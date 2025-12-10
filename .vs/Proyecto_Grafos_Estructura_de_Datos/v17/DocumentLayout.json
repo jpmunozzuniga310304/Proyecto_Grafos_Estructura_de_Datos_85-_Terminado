@@ -1,0 +1,147 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\josep\\source\\repos\\Proyecto_Grafos_Estructura_de_Datos-modificado\\Proyecto_Grafos_Estructura_de_Datos-main.escritorio\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FE78F7E6-843B-4E4F-8303-793CDCF13EA1}|Proyecto_Grafos_Estructura_de_Datos\\Proyecto_Grafos_Estructura_de_Datos.csproj|C:\\Users\\josep\\source\\repos\\Proyecto_Grafos_Estructura_de_Datos-modificado\\Proyecto_Grafos_Estructura_de_Datos-main.escritorio\\proyecto_grafos_estructura_de_datos\\grafo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE78F7E6-843B-4E4F-8303-793CDCF13EA1}|Proyecto_Grafos_Estructura_de_Datos\\Proyecto_Grafos_Estructura_de_Datos.csproj|solutionrelative:proyecto_grafos_estructura_de_datos\\grafo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE78F7E6-843B-4E4F-8303-793CDCF13EA1}|Proyecto_Grafos_Estructura_de_Datos\\Proyecto_Grafos_Estructura_de_Datos.csproj|c:\\users\\josep\\source\\repos\\proyecto_grafos_estructura_de_datos-modificado\\proyecto_grafos_estructura_de_datos-main.escritorio\\proyecto_grafos_estructura_de_datos\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE78F7E6-843B-4E4F-8303-793CDCF13EA1}|Proyecto_Grafos_Estructura_de_Datos\\Proyecto_Grafos_Estructura_de_Datos.csproj|solutionrelative:proyecto_grafos_estructura_de_datos\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE78F7E6-843B-4E4F-8303-793CDCF13EA1}|Proyecto_Grafos_Estructura_de_Datos\\Proyecto_Grafos_Estructura_de_Datos.csproj|C:\\Users\\josep\\source\\repos\\Proyecto_Grafos_Estructura_de_Datos-modificado\\Proyecto_Grafos_Estructura_de_Datos-main.escritorio\\proyecto_grafos_estructura_de_datos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE78F7E6-843B-4E4F-8303-793CDCF13EA1}|Proyecto_Grafos_Estructura_de_Datos\\Proyecto_Grafos_Estructura_de_Datos.csproj|solutionrelative:proyecto_grafos_estructura_de_datos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE78F7E6-843B-4E4F-8303-793CDCF13EA1}|Proyecto_Grafos_Estructura_de_Datos\\Proyecto_Grafos_Estructura_de_Datos.csproj|C:\\Users\\josep\\source\\repos\\Proyecto_Grafos_Estructura_de_Datos-modificado\\Proyecto_Grafos_Estructura_de_Datos-main.escritorio\\proyecto_grafos_estructura_de_datos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FE78F7E6-843B-4E4F-8303-793CDCF13EA1}|Proyecto_Grafos_Estructura_de_Datos\\Proyecto_Grafos_Estructura_de_Datos.csproj|solutionrelative:proyecto_grafos_estructura_de_datos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE78F7E6-843B-4E4F-8303-793CDCF13EA1}|Proyecto_Grafos_Estructura_de_Datos\\Proyecto_Grafos_Estructura_de_Datos.csproj|C:\\Users\\josep\\source\\repos\\Proyecto_Grafos_Estructura_de_Datos-modificado\\Proyecto_Grafos_Estructura_de_Datos-main.escritorio\\proyecto_grafos_estructura_de_datos\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{FE78F7E6-843B-4E4F-8303-793CDCF13EA1}|Proyecto_Grafos_Estructura_de_Datos\\Proyecto_Grafos_Estructura_de_Datos.csproj|solutionrelative:proyecto_grafos_estructura_de_datos\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE78F7E6-843B-4E4F-8303-793CDCF13EA1}|Proyecto_Grafos_Estructura_de_Datos\\Proyecto_Grafos_Estructura_de_Datos.csproj|C:\\Users\\josep\\source\\repos\\Proyecto_Grafos_Estructura_de_Datos-modificado\\Proyecto_Grafos_Estructura_de_Datos-main.escritorio\\proyecto_grafos_estructura_de_datos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE78F7E6-843B-4E4F-8303-793CDCF13EA1}|Proyecto_Grafos_Estructura_de_Datos\\Proyecto_Grafos_Estructura_de_Datos.csproj|solutionrelative:proyecto_grafos_estructura_de_datos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{5a4e9529-b6a0-46b5-be4f-0f0b239bc0eb}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.resx",
+              "DocumentMoniker": "C:\\Users\\josep\\source\\repos\\Proyecto_Grafos_Estructura_de_Datos-modificado\\Proyecto_Grafos_Estructura_de_Datos-main.escritorio\\Proyecto_Grafos_Estructura_de_Datos\\Form1.resx",
+              "RelativeDocumentMoniker": "Proyecto_Grafos_Estructura_de_Datos\\Form1.resx",
+              "ToolTip": "C:\\Users\\josep\\source\\repos\\Proyecto_Grafos_Estructura_de_Datos-modificado\\Proyecto_Grafos_Estructura_de_Datos-main.escritorio\\Proyecto_Grafos_Estructura_de_Datos\\Form1.resx",
+              "RelativeToolTip": "Proyecto_Grafos_Estructura_de_Datos\\Form1.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-12-09T05:24:29.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\josep\\source\\repos\\Proyecto_Grafos_Estructura_de_Datos-modificado\\Proyecto_Grafos_Estructura_de_Datos-main.escritorio\\Proyecto_Grafos_Estructura_de_Datos\\Form1.cs",
+              "RelativeDocumentMoniker": "Proyecto_Grafos_Estructura_de_Datos\\Form1.cs",
+              "ToolTip": "C:\\Users\\josep\\source\\repos\\Proyecto_Grafos_Estructura_de_Datos-modificado\\Proyecto_Grafos_Estructura_de_Datos-main.escritorio\\Proyecto_Grafos_Estructura_de_Datos\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Proyecto_Grafos_Estructura_de_Datos\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T02:47:48.551Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\josep\\source\\repos\\Proyecto_Grafos_Estructura_de_Datos-modificado\\Proyecto_Grafos_Estructura_de_Datos-main.escritorio\\Proyecto_Grafos_Estructura_de_Datos\\Program.cs",
+              "RelativeDocumentMoniker": "Proyecto_Grafos_Estructura_de_Datos\\Program.cs",
+              "ToolTip": "C:\\Users\\josep\\source\\repos\\Proyecto_Grafos_Estructura_de_Datos-modificado\\Proyecto_Grafos_Estructura_de_Datos-main.escritorio\\Proyecto_Grafos_Estructura_de_Datos\\Program.cs",
+              "RelativeToolTip": "Proyecto_Grafos_Estructura_de_Datos\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T05:44:31.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\josep\\source\\repos\\Proyecto_Grafos_Estructura_de_Datos-modificado\\Proyecto_Grafos_Estructura_de_Datos-main.escritorio\\Proyecto_Grafos_Estructura_de_Datos\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Proyecto_Grafos_Estructura_de_Datos\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\josep\\source\\repos\\Proyecto_Grafos_Estructura_de_Datos-modificado\\Proyecto_Grafos_Estructura_de_Datos-main.escritorio\\Proyecto_Grafos_Estructura_de_Datos\\Form1.Designer.cs",
+              "RelativeToolTip": "Proyecto_Grafos_Estructura_de_Datos\\Form1.Designer.cs",
+              "ViewState": "AgIAAIwAAAAAAAAAAAAIwKYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T01:48:09.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Grafo.cs",
+              "DocumentMoniker": "C:\\Users\\josep\\source\\repos\\Proyecto_Grafos_Estructura_de_Datos-modificado\\Proyecto_Grafos_Estructura_de_Datos-main.escritorio\\Proyecto_Grafos_Estructura_de_Datos\\Grafo.cs",
+              "RelativeDocumentMoniker": "Proyecto_Grafos_Estructura_de_Datos\\Grafo.cs",
+              "ToolTip": "C:\\Users\\josep\\source\\repos\\Proyecto_Grafos_Estructura_de_Datos-modificado\\Proyecto_Grafos_Estructura_de_Datos-main.escritorio\\Proyecto_Grafos_Estructura_de_Datos\\Grafo.cs",
+              "RelativeToolTip": "Proyecto_Grafos_Estructura_de_Datos\\Grafo.cs",
+              "ViewState": "AgIAACEBAAAAAAAAAAAwwEYBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T01:41:26.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\josep\\source\\repos\\Proyecto_Grafos_Estructura_de_Datos-modificado\\Proyecto_Grafos_Estructura_de_Datos-main.escritorio\\Proyecto_Grafos_Estructura_de_Datos\\Form1.cs",
+              "RelativeDocumentMoniker": "Proyecto_Grafos_Estructura_de_Datos\\Form1.cs",
+              "ToolTip": "C:\\Users\\josep\\source\\repos\\Proyecto_Grafos_Estructura_de_Datos-modificado\\Proyecto_Grafos_Estructura_de_Datos-main.escritorio\\Proyecto_Grafos_Estructura_de_Datos\\Form1.cs",
+              "RelativeToolTip": "Proyecto_Grafos_Estructura_de_Datos\\Form1.cs",
+              "ViewState": "AgIAAD4BAAAAAAAAAAAwwGQBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T01:35:50.086Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

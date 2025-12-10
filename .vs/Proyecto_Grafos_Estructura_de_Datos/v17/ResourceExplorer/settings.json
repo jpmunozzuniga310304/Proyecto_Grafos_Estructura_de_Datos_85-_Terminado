@@ -1,0 +1,24 @@
+{
+  "ShowEmptyProjects": true,
+  "SelectedGroups": [
+    "C:\\Users\\Josue\\OneDrive - Universidad Hispanoamericana\\Escritorio\\Proyecto_Grafos_Estructura_de_Datos-main.escritorio\\Proyecto_Grafos_Estructura_de_Datos\\Properties\\Resources.resx",
+    "C:\\Users\\Josue\\OneDrive - Universidad Hispanoamericana\\Escritorio\\Proyecto_Grafos_Estructura_de_Datos-main.escritorio\\Proyecto_Grafos_Estructura_de_Datos\\Form1.resx"
+  ],
+  "ExpandedProjects": [
+    "C:\\Users\\Josue\\OneDrive - Universidad Hispanoamericana\\Escritorio\\Proyecto_Grafos_Estructura_de_Datos-main.escritorio\\Proyecto_Grafos_Estructura_de_Datos\\Proyecto_Grafos_Estructura_de_Datos.csproj"
+  ],
+  "EnableSpellChecker": true,
+  "ColumnOrder": [
+    "name",
+    "type",
+    "neutral-value",
+    "neutral-comment",
+    "file-path",
+    "file-name"
+  ],
+  "VisibleColumnKeys": [
+    "name",
+    "neutral-comment",
+    "neutral-value"
+  ]
+}
